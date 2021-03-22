@@ -1,1 +1,1 @@
-Welcome to the decisoes-normativas wiki!
+Repositório de Legislação de Pessoal do TRE-SP
